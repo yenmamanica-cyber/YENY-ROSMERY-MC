@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comida Rápida</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header id="inicio">
+        <div class="menu container">
+            <img class="logo-1" src="imagenes/logo.svg" alt="Logo">
+            <input type="checkbox" id="menu" />
+            <label for="menu">
+                <img src="imagenes/menu.png" class="menu-icono" alt="Icono Menu">
+            </label>
+            <nav class="navbar">
+                <div class="menu-1">
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#productos">Productos</a></li>
+                    </ul>
+                </div>
+                <img class="logo-2" src="imagenes/logo.svg" alt="Logo">
+
+                <div class="menu-2">
+                    <ul>
+                        <li><a href="#horario">Horario</a></li>
+                    </ul>
+                    <div class="socials">
+                        <a href="#">
+                            <div class="social">
+                                <img src="imagenes/s1.svg" alt="">
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="social">
+                                <img src="imagenes/s2.svg" alt="">
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="social">
+                                <img src="imagenes/s3.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+                    <div class="cart-icon-top" onclick="toggleCarrito()">
+                        🛒 <span id="cart-count-badge">0</span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="header-content container">
+            <div class="swiper mySwiper-1">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="slider">
+                            <div class="slider-txt">
+                                <h1>HAMBURGUESA</h1>
+                                <p>
+                                    Disfruta de la mejor hamburguesa artesanal de la ciudad. 
+                                    Preparada con carne 100% selecta, vegetales frescos de temporada 
+                                    y nuestro ingrediente secreto en el pan.
+                                </p>
+                                <div class="botones">
+                                    <a href="#productos" class="btn-1">Comprar</a>
+                                    <a href="#productos" class="btn-1">Menú</a>
+                                </div>
+                            </div>
+                            <div class="slider-img">
+                                <img src="imagenes/slider1.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slider">
+                            <div class="slider-txt">
+                                <h1>TORTA</h1>
+                                <p>
+                                    Tradición y sabor en cada bocado. Rellena con ingredientes 
+                                    premium bien sazonados y un toque crujiente único que te 
+                                    hará repetir la experiencia.
+                                </p>
+                                <div class="botones">
+                                    <a href="#productos" class="btn-1">Comprar</a>
+                                    <a href="#productos" class="btn-1">Menú</a>
+                                </div>
+                            </div>
+                            <div class="slider-img">
+                                <img src="imagenes/slider2.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="slider">
+                            <div class="slider-txt">
+                                <h1>PAN CON CHICHARRON</h1>
+                                <p>
+                                    La versión doble para los amantes del buen comer. 
+                                    Extra queso fundido, tocino crujiente y una explosión 
+                                    de jugosidad sin límites.
+                                </p>
+                                <div class="botones">
+                                    <a href="#productos" class="btn-1">Comprar</a>
+                                    <a href="#productos" class="btn-1">Menú</a>
+                                </div>
+                            </div>
+                            <div class="slider-img">
+                                <img src="imagenes/slider3.png" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </header>
+
+    <main class="products" id="productos">
+        <div class="tabs container">
+
+            <input type="radio" name="tabs" id="tab1" checked="checked" class="tabInput" value="1">
+            <label for="tab1">Hamburguesa</label>
+            <div class="tab">
+                <div class="swiper mySwiper-2" id="swiper1">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food1.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Clásica Sencilla</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Clásica Sencilla', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food2.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Con Queso</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Con Queso', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food3.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Especial BBQ</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Especial BBQ', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food1.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Hamburguesa Bacon</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Hamburguesa Bacon', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food2.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Hamburguesa Crispy</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Hamburguesa Crispy', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food3.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Doble Premium</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Doble Premium', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+            <input type="radio" name="tabs" id="tab2" class="tabInput" value="2">
+            <label for="tab2">Burritos</label>
+            <div class="tab">
+                <div class="swiper mySwiper-2" id="swiper2">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food4.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Burrito de Pollo</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Burrito de Pollo', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food5.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Burrito de Res</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Burrito de Res', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food6.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Burrito Mixto</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Burrito Mixto', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food4.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Burrito Chipotle</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Burrito Chipotle', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food5.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Burrito Veggie</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Burrito Veggie', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food6.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Burrito Especial</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Burrito Especial', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+            <input type="radio" name="tabs" id="tab3" class="tabInput" value="3">
+            <label for="tab3">Variedad</label>
+            <div class="tab">
+                <div class="swiper mySwiper-2" id="swiper3">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food7.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Papas Especiales</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Papas Especiales', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food8.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Nuggets de Pollo</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Nuggets de Pollo', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food9.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Aros de Cebolla</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Aros de Cebolla', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food7.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Papas con Queso</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Papas con Queso', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food8.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Alitas BBQ</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Alitas BBQ', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="product">
+                               <div class="product-img">
+                                    <h4>Nuevo</h4>
+                                    <img src="imagenes/food9.png" alt="">
+                                </div>
+                                <div class="product-txt">
+                                    <h4>Dedos de Queso</h4>
+                                    <p>Calidad premium</p>
+                                    <span class="price">$80.00</span>
+                                    <button class="btn-add-cart" onclick="agregarAlCarrito('Dedos de Queso', 80.00)">Comprar</button>
+                                </div> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+        </div>
+    </main>
+
+    <section class="info container" id="servicios">
+        <div class="info-img">
+            <img src="imagenes/info.png" alt="">
+        </div>
+        <div class="info-txt">
+            <h2>Información</h2>
+            <p>
+                Nos dedicamos a ofrecerte una experiencia gastronómica inigualable con un servicio rápido, 
+                amigable y con los más altos estándares de higiene. Atendemos eventos especiales, pedidos de 
+                entrega inmediata a domicilio y retiros directamente en sucursal con promociones exclusivas semanales.
+            </p>
+            <a href="#horario" class="btn-2">Más información</a>
+        </div>
+    </section>
+
+    <section class="horario" id="horario">
+        <div class="horario-info container">
+            <h2>Horario</h2>
+            <div class="horario-txt">
+                <div class="txt">
+                    <h4>Dirección</h4>
+                    <p>Avenida de los Sabores 456</p>
+                    <p>Distrito Central Gastronómico</p>
+                </div>
+                <div class="txt">
+                    <h4>Horario</h4>
+                    <p>Lunes a Viernes: 11am a 10pm</p>
+                    <p>Sábado y Domingo: 1pm a 10pm</p>
+                </div>
+                <div class="txt">
+                    <h4>Teléfono</h4>
+                    <p>900511316</p>
+                    <p>900983112</p>
+                </div>
+                <div class="txt">
+                    <h4>Redes Sociales</h4>
+                    <div class="socials">
+                        <a href="#">
+                            <div class="social">
+                                <img src="imagenes/s1.svg" alt="">
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="social">
+                                <img src="imagenes/s2.svg" alt="">
+                            </div>
+                        </a>
+                        <a href="#">
+                            <div class="social">
+                                <img src="imagenes/s3.svg" alt="">
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section> 
+        <iframe class="maps" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d25580.368119580588!2d-69.46794279999999!3d-16.2168832!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1ses!2spe!4v1780787627450!5m2!1ses!2spe" 
+        width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <footer class="footer container">
+        <img class="logo-2" src="imagenes/logo.svg" alt="">
+        <div class="links">
+            <h4>Secciones</h4>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#productos">Productos</a></li>
+                <li><a href="#horario">Horario</a></li>
+            </ul>
+        </div>
+        <div class="links">
+            <h4>Soporte</h4>
+            <ul>
+                <li><a href="#">Términos y Condiciones</a></li>
+                <li><a href="#">Políticas de Privacidad</a></li>
+                <li><a href="#">Libro de Reclamaciones</a></li>
+                <li><a href="#">Preguntas Frecuentes</a></li>
+            </ul>
+        </div>
+        <div class="links">
+            <h4>Contacto</h4>
+            <div class="socials">
+                <a href="#">
+                    <div class="social">
+                        <img src="imagenes/s1.svg" alt="">
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="social">
+                        <img src="imagenes/s2.svg" alt="">
+                    </div>
+                </a>
+                <a href="#">
+                    <div class="social">
+                        <img src="imagenes/s3.svg" alt="">
+                    </div>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="shopping-cart-panel" class="cart-panel">
+        <div class="cart-header">
+            <h3>Tu Carrito</h3>
+            <button class="close-cart-btn" onclick="toggleCarrito()">✖</button>
+        </div>
+        <div id="cart-items-container" class="cart-items">
+            <p class="empty-message">Tu carrito está vacío.</p>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">Total: <span id="cart-total-price">$0.00</span></div>
+            <button class="checkout-btn" onclick="procesarCompra()">Finalizar Pedido</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
